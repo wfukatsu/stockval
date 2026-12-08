@@ -15,12 +15,12 @@
 ## ダウンロード（macOS 版）
 
 - **最新リリース**: [Releases ページ](https://github.com/wfukatsu/stockval/releases/latest)
-- **直接ダウンロード**: [`Stockval-1.2.1-macOS-arm64.zip`](https://github.com/wfukatsu/stockval/releases/download/v1.2.1/Stockval-1.2.1-macOS-arm64.zip)（SHA-256 は [SHA256SUMS.txt](https://github.com/wfukatsu/stockval/releases/download/v1.2.1/SHA256SUMS.txt)）
+- **直接ダウンロード**: [`Stockval-1.3.0-macOS-arm64.zip`](https://github.com/wfukatsu/stockval/releases/download/v1.3.0/Stockval-1.3.0-macOS-arm64.zip)（SHA-256 は [SHA256SUMS.txt](https://github.com/wfukatsu/stockval/releases/download/v1.3.0/SHA256SUMS.txt)）
 - **動作環境**: macOS 14.0 (Sonoma) 以降 / Apple Silicon (`arm64`)
 
 ### インストール・初回起動の手順
 
-1. `Stockval-1.2.1-macOS-arm64.zip` をダウンロードして展開し、`Stockval.app` を `/Applications`（アプリケーション）フォルダへ移動します。
+1. `Stockval-1.3.0-macOS-arm64.zip` をダウンロードして展開し、`Stockval.app` を `/Applications`（アプリケーション）フォルダへ移動します。
 2. 本バイナリは Apple Developer ID による公証を行っていないため、初回起動時に macOS Gatekeeper の警告が出る場合があります。その場合はターミナルで以下を実行してから開いてください。
    ```sh
    xattr -cr /Applications/Stockval.app
@@ -39,7 +39,7 @@
 - **銘柄詳細（統合「概要」タブ + 刷新 DCF + 右側 AI チャット）**: 日本株・米国株ともに会社概要（ローカル→Wikipedia→AI 生成キャッシュ）と主要指標を 1 タブに統合。理論株価（DCF）タブは 0.5% 刻みスライダー・クイックプリセット・感応度ヒートマップを搭載（米国株は米国 10 年国債利回り・USD＋円換算対応）。
 - **日米対応マルチプロバイダ AI 分析 & 業界地図（`⌘3`）**: 市場推奨（`日本株` / `米国株` / `日米すべて`）・長期保有分析（米国ティッカー検索・USD 3 シナリオシミュレータ対応）・トレンド因果グラフ（日米横断サプライチェーン・KG 2 ホップ裏方発掘）・**業界地図（日米横断・非上場主要企業対応・陣営マップ／バリューチェーン切替・増収増益矢印・5年業績推移＆収益性散布図・市場シェア／用語集／再編年表／人員処遇の軽量／詳細オプション選択・A3 横見開き 2〜3 ページベクター PDF 出力）**・日米統合見守り分析・銘柄詳細チャットをすべて自動保存。
 - **日米非上場企業の一次データ調査 ＆ 個人 iCloud 原本転送（個人利用）**: 国内の**官報（決算公告 PDF・破産等プライバシー記事除外ガード付き）・EDINET 非上場有報提出会社・gBizINFO API（無料・任意）**、および米国の**SEC EDGAR Form D・USAspending.gov（連邦契約）・GLEIF LEI（最終親会社）**から非上場企業の一次データを取得し、業界地図や非上場詳細シートへ自動統合。官報 PDF・有価証券報告書 ZIP・SEC 提出書類などの大容量原本は個人契約の **iCloud Drive（`Stockval/documents/`）へ自動転送＆ローカル実体自動解放**（閲覧時オンデマンド復元）に対応。
-- **日米統合 見守りリスト（`⌘4`・ユーザー管理分類タグ対応）＆ポートフォリオ（`⌘5`）**: 利用者自身が作成・色設定・名前変更・並び替え・削除できる**分類タグ**（iCloud Drive 双方向同期対応）で見守り銘柄を自由に分類・絞り込み。SEC 開示（10-K / 10-Q / 20-F / 6-K）を含む差分ハイライト、および日本株・米国株を最新 `USD/JPY` で円換算合算した統合ポートフォリオ管理。
+- **日米統合 見守りリスト（`⌘4`・分類タグ対応）＆ポートフォリオ・売り時判断材料（`⌘5`）**: 利用者自身が作成・色設定・名前変更・並び替え・削除できる**分類タグ**（iCloud Drive 双方向同期対応）で見守り銘柄を自由に分類・絞り込み。保有株は**保有株数・購入時の金額（1 株あたり平均取得単価／購入総額の自動換算切替）・米国株の購入時為替レート・投資メモ**を登録でき、含み損益（為替寄与の内訳付き）・DCF 上値余地・割安スコア・財務リスク・ポートフォリオ偏りから**売り時点検（売却検討度・判断材料カード）**を自動生成し、長期保有 AI 分析や銘柄詳細チャットへも自動連携。
 - **サービス別並列データ取得（`⌘8`）＆単一 Keychain 保護（`⌘9`）**: 異なる外部サービスを DAG 依存関係に沿って並列取得し、同期時間を大幅に短縮。全 API キーは単一の Keychain 項目へ統合＋キャッシュにより起動時の許可確認を最小化。
 - **規約配慮の個別 ON / OFF 設定（`⌘9`）**: 東証日報 PDF 補完・Google ニュース RSS 自動取得・Google ニュース見出しの外部 AI 送信（既定 OFF）・Wikipedia 自動取得を個別に切り替え可能（「すべて OFF（厳格運用）」ボタン付き）。
 
