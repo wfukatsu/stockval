@@ -28,7 +28,7 @@ stockval が使う API、PDF、フィードには、それぞれ提供元の利�
 | 有価証券報告書など | EDINET API v2、EDINET コードリスト（金融庁） | 公共データ利用規約（PDL1.0）。出典の記載が要る。短時間の大量アクセスは禁止 | 原文 |
 | 10年国債の利回り | 財務省「国債金利情報」の CSV | 特記がなければ公共データ利用規約（PDL1.0） | 原文 |
 | ニュースの見出し | Google ニュースの検索フィード（RSS） | フィードに、個人の非商用の利用に限る旨の記載がある（macOS 版は設定で取得・AI 送信を個別 OFF 可） | 原文 |
-| 会社概要の補完（macOS 版） | 日本語 Wikipedia REST / Action API | CC BY-SA 4.0。出典表示と連絡先付き User-Agent が必要（macOS 版は設定で OFF 可） | 原文 |
+| 会社概要の補完（macOS 版） | Wikipedia REST / Action API（日本株: `ja.wikipedia.org` / 米国株: `en.wikipedia.org`） | CC BY-SA 4.0。出典表示と連絡先付き User-Agent が必要（macOS 版は設定で OFF 可） | 原文 |
 | 外国株の財務諸表・開示（macOS 版） | SEC EDGAR API（米国 SEC、API キー不要） | パブリックドメイン。連絡先入り `User-Agent` 必須、最大 10 req/sec（アプリ側で制限） | 原文 |
 | 外国株の株価（macOS 版） | Massive（旧 Polygon.io）Free API（鍵が要る） | 個人の非商用利用限定。取得データの公開・共有・再配布は不可。5 req/min・過去 2 年 EOD | 原文 |
 | 米国 10 年国債利回り（macOS 版） | 米国財務省 Daily Treasury Par Yield Curve CSV | パブリックドメイン。API キー不要 | 原文 |

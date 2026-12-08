@@ -15,12 +15,12 @@
 ## ダウンロード（macOS 版）
 
 - **最新リリース**: [Releases ページ](https://github.com/wfukatsu/stockval/releases/latest)
-- **直接ダウンロード**: [`Stockval-1.1.1-macOS-arm64.zip`](https://github.com/wfukatsu/stockval/releases/download/v1.1.1/Stockval-1.1.1-macOS-arm64.zip)（SHA-256 は [SHA256SUMS.txt](https://github.com/wfukatsu/stockval/releases/download/v1.1.1/SHA256SUMS.txt)）
+- **直接ダウンロード**: [`Stockval-1.1.2-macOS-arm64.zip`](https://github.com/wfukatsu/stockval/releases/download/v1.1.2/Stockval-1.1.2-macOS-arm64.zip)（SHA-256 は [SHA256SUMS.txt](https://github.com/wfukatsu/stockval/releases/download/v1.1.2/SHA256SUMS.txt)）
 - **動作環境**: macOS 14.0 (Sonoma) 以降 / Apple Silicon (`arm64`)
 
 ### インストール・初回起動の手順
 
-1. `Stockval-1.1.1-macOS-arm64.zip` をダウンロードして展開し、`Stockval.app` を `/Applications`（アプリケーション）フォルダへ移動します。
+1. `Stockval-1.1.2-macOS-arm64.zip` をダウンロードして展開し、`Stockval.app` を `/Applications`（アプリケーション）フォルダへ移動します。
 2. 本バイナリは Apple Developer ID による公証を行っていないため、初回起動時に macOS Gatekeeper の警告が出る場合があります。その場合はターミナルで以下を実行してから開いてください。
    ```sh
    xattr -cr /Applications/Stockval.app
