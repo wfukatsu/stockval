@@ -15,12 +15,12 @@
 ## ダウンロード（macOS 版）
 
 - **最新リリース**: [Releases ページ](https://github.com/wfukatsu/stockval/releases/latest)
-- **直接ダウンロード**: [`Stockval-1.3.1-macOS-arm64.zip`](https://github.com/wfukatsu/stockval/releases/download/v1.3.1/Stockval-1.3.1-macOS-arm64.zip)（SHA-256 は [SHA256SUMS.txt](https://github.com/wfukatsu/stockval/releases/download/v1.3.1/SHA256SUMS.txt)）
+- **直接ダウンロード**: [`Stockval-1.4.0-macOS-arm64.zip`](https://github.com/wfukatsu/stockval/releases/download/v1.4.0/Stockval-1.4.0-macOS-arm64.zip)（SHA-256 は [SHA256SUMS.txt](https://github.com/wfukatsu/stockval/releases/download/v1.4.0/SHA256SUMS.txt)）
 - **動作環境**: macOS 14.0 (Sonoma) 以降 / Apple Silicon (`arm64`)
 
 ### インストール・初回起動の手順
 
-1. `Stockval-1.3.1-macOS-arm64.zip` をダウンロードして展開し、`Stockval.app` を `/Applications`（アプリケーション）フォルダへ移動します。
+1. `Stockval-1.4.0-macOS-arm64.zip` をダウンロードして展開し、`Stockval.app` を `/Applications`（アプリケーション）フォルダへ移動します。
 2. 本バイナリは Apple Developer ID による公証を行っていないため、初回起動時に macOS Gatekeeper の警告が出る場合があります。その場合はターミナルで以下を実行してから開いてください。
    ```sh
    xattr -cr /Applications/Stockval.app
@@ -33,6 +33,7 @@
 
 ## 主な機能
 
+- **ホーム画面・今日の動き（`⌘0`）**: 起動直後に **主要指数・為替・金利ストリップ**（FRED 公式 CSV による日経平均・S&P 500・NASDAQ・NY ダウ・VIX、J-Quants TOPIX、ECB 為替、日米 10 年国債利回り。未取得・遅延時は ETF へ自動フォールバック）、市場の広がり＆保有株当日損益の KPI カード、**横長 AI サマリーバー**（ワンクリック分析＋テーマ／確認点展開）、**注目すべき動き＆見守りリストのビジュアルカード**（1 か月エリアグラフ・普段比 σ 振れ幅メーター・1 年レンジ位置バー）、2 段構成の今日のニュース（市況／見守り・保有／個別銘柄）、業種別騰落バー、および **常設の右 AI 質問ペイン** を一画面で把握できます。
 - **日本株一覧（`⌘1`）＆外国株一覧（米国上場・ADR `⌘⇧1`）**: 1 日〜1 年のスパークライン列を自由に追加・削除（プロ表示では全 5 期間一括表示）。割安判定に財務警告・会計リスクがある場合は明確な「`⚠ 要注意`」バッジと詳細ツールチップで区別可能。外国株は **SEC EDGAR（無料・キー不要）・Massive Free（旧 Polygon.io）・米国財務省 10 年国債・Frankfurter 為替** でローカル構築し、**USD 主表示＋基準日為替による円換算併記** に対応。
 - **現在株価の強調表示**: 銘柄詳細ヘッダー直下の **32pt ヒーロー株価バー**（USD＋円換算・前日/1週/1年騰落率・時価総額）、右ペインの **28pt クオートカード**、一覧テーブルの太字株価列、AI レポートの強調表示で一目で現在値を把握可能。
 - **業種別マップ（`⌘2`）**: `日本株`（東証 33 業種）／`外国株`（米国セクター）を切り替え、割安度と 1 年／1 週間／1 日騰落率をヒートマップで俯瞰。
