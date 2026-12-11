@@ -4,6 +4,10 @@
 
 > 本リポジトリでは **ドキュメント** および **macOS 版バイナリ（[Releases](https://github.com/wfukatsu/stockval/releases)）** のみを公開しています。
 
+![Stockval for macOS ホーム画面・今日の動き（架空の見本データ）](docs/guide/images/00-home.png)
+
+![Stockval for macOS ホーム画面・見守りリストカード（架空の見本データ）](docs/guide/images/00b-home-watch-news.png)
+
 ![Stockval for macOS 全銘柄一覧（架空の見本データ）](docs/guide/images/01-stocks-overview.png)
 
 ![Stockval for macOS 外国株一覧・USD＋円換算（架空の見本データ）](docs/guide/images/14-foreign-stocks.png)
@@ -50,7 +54,7 @@
 
 | 文書 | 内容 |
 |---|---|
-| **[ビジュアル操作ガイド（実画面ショット 19 枚付き）](docs/guide/stockval-guide.md)** | 初回起動、日本株・外国株・米国株 AI・統合ポートフォリオ・並列同期・iCloud 移送・規約配慮トグルの全画面ガイド |
+| **[ビジュアル操作ガイド（実画面ショット付き）](docs/guide/stockval-guide.md)** | 初回起動、日本株・外国株・米国株 AI・統合ポートフォリオ・並列同期・iCloud 移送・規約配慮トグルの全画面ガイド |
 | **[外国株式（米国上場株・ADR）セットアップ・要件定義](docs/foreign-stocks-requirements.md)** | 個人向け無料 API 構成、Massive Free 無料登録手順、USD＋円換算・統合ポートフォリオ・米国株 AI 分析仕様 |
 | **[データの利用条件と注意](docs/data-usage.md)** | J-Quants / EDINET / SEC EDGAR / Massive Free / 米国財務省 / Frankfurter / 官報 / gBizINFO / USAspending / GLEIF / 東証日報 / Google ニュース / Wikipedia / 各 LLM の利用条件と解約時の削除対象 |
 
